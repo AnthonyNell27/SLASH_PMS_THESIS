@@ -1,0 +1,404 @@
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Project ID: 66
+Current Date: 2024-12-01
+Executing Division Query: SELECT pd.pd_id, pd.division, pp.duration_deadline, IFNULL(prog.progress, 0) as progress, pd.difficulty_rating 
+                  FROM project_division pd
+                  JOIN project_partition pp ON pd.pd_id = pp.pd_id
+                  LEFT JOIN project_progress prog ON pp.pp_id = prog.pp_id
+                  WHERE pp.project_id = 66
+Fetched Division: {"pd_id":"1","division":"Development","duration_deadline":"2024-12-04","progress":"0","difficulty_rating":"60"}
+Fetched Division: {"pd_id":"2","division":"QA \/ iUAT","duration_deadline":"2024-12-10","progress":"0","difficulty_rating":"20"}
+Fetched Division: {"pd_id":"3","division":"Presentation","duration_deadline":"2024-12-13","progress":"0","difficulty_rating":"1"}
+Fetched Division: {"pd_id":"4","division":"UAT","duration_deadline":"2024-12-19","progress":"0","difficulty_rating":"1"}
+Fetched Division: {"pd_id":"5","division":"POC - Installation \/ Deployment","duration_deadline":"2024-12-21","progress":"0","difficulty_rating":"50"}
+Fetched Division: {"pd_id":"6","division":"POC - Production","duration_deadline":"2024-12-24","progress":"0","difficulty_rating":"50"}
+Fetched Division: {"pd_id":"7","division":"Closed Sales","duration_deadline":"2024-12-28","progress":"0","difficulty_rating":"20"}
+Fetched Division: {"pd_id":"8","division":"PO","duration_deadline":"2024-12-31","progress":"0","difficulty_rating":"10"}
+Number of Divisions: 8
+Division: Development, Days Until Deadline: 3
+Urgent Division: Development, Days Until Deadline: 3
+Division: QA / iUAT, Days Until Deadline: 9
+Division: Presentation, Days Until Deadline: 12
+Division: UAT, Days Until Deadline: 18
+Division: POC - Installation / Deployment, Days Until Deadline: 20
+Division: POC - Production, Days Until Deadline: 23
+Division: Closed Sales, Days Until Deadline: 27
+Division: PO, Days Until Deadline: 30
+Transferred 1 day(s) from Presentation to Development
+Suggested Changes for All Divisions: [{"pd_id":"3","division":"Presentation","suggested_deadline":"2024-12-12"},{"pd_id":"1","division":"Development","suggested_deadline":"2024-12-05"}]
+fetch_all_divisions.php - Project ID: 66
+Executing Division Query (fetch_all_divisions.php): SELECT pd.pd_id, pd.division, pp.duration_deadline 
+                  FROM project_division pd
+                  JOIN project_partition pp ON pd.pd_id = pp.pd_id
+                  WHERE pp.project_id = 66
+Fetched Divisions (fetch_all_divisions.php): [{"pd_id":"1","division":"Development","duration_deadline":"2024-12-04"},{"pd_id":"2","division":"QA \/ iUAT","duration_deadline":"2024-12-10"},{"pd_id":"3","division":"Presentation","duration_deadline":"2024-12-13"},{"pd_id":"4","division":"UAT","duration_deadline":"2024-12-19"},{"pd_id":"5","division":"POC - Installation \/ Deployment","duration_deadline":"2024-12-21"},{"pd_id":"6","division":"POC - Production","duration_deadline":"2024-12-24"},{"pd_id":"7","division":"Closed Sales","duration_deadline":"2024-12-28"},{"pd_id":"8","division":"PO","duration_deadline":"2024-12-31"}]
+Project ID: 66
+Current Date: 2024-12-01
+Executing Division Query: SELECT pd.pd_id, pd.division, pp.duration_deadline, IFNULL(prog.progress, 0) as progress, pd.difficulty_rating 
+                  FROM project_division pd
+                  JOIN project_partition pp ON pd.pd_id = pp.pd_id
+                  LEFT JOIN project_progress prog ON pp.pp_id = prog.pp_id
+                  WHERE pp.project_id = 66
+Fetched Division: {"pd_id":"1","division":"Development","duration_deadline":"2024-12-05","progress":"0","difficulty_rating":"60"}
+Fetched Division: {"pd_id":"2","division":"QA \/ iUAT","duration_deadline":"2024-12-10","progress":"0","difficulty_rating":"20"}
+Fetched Division: {"pd_id":"3","division":"Presentation","duration_deadline":"2024-12-13","progress":"0","difficulty_rating":"1"}
+Fetched Division: {"pd_id":"4","division":"UAT","duration_deadline":"2024-12-19","progress":"0","difficulty_rating":"1"}
+Fetched Division: {"pd_id":"5","division":"POC - Installation \/ Deployment","duration_deadline":"2024-12-21","progress":"0","difficulty_rating":"50"}
+Fetched Division: {"pd_id":"6","division":"POC - Production","duration_deadline":"2024-12-24","progress":"0","difficulty_rating":"50"}
+Fetched Division: {"pd_id":"7","division":"Closed Sales","duration_deadline":"2024-12-28","progress":"0","difficulty_rating":"20"}
+Fetched Division: {"pd_id":"8","division":"PO","duration_deadline":"2024-12-31","progress":"0","difficulty_rating":"10"}
+Number of Divisions: 8
+Division: Development, Days Until Deadline: 4
+Division: QA / iUAT, Days Until Deadline: 9
+Division: Presentation, Days Until Deadline: 12
+Division: UAT, Days Until Deadline: 18
+Division: POC - Installation / Deployment, Days Until Deadline: 20
+Division: POC - Production, Days Until Deadline: 23
+Division: Closed Sales, Days Until Deadline: 27
+Division: PO, Days Until Deadline: 30
+No divisions are 3 days or less from the deadline
+==== Debug Log Start ====
+Division ID: 363
+Division Name: 
+==== Debug Log Start ====
+Division ID: 361
+Division Name: 
+==== Debug Log Start ====
+Division ID: 363
+Division Name: 
+==== Debug Log Start ====
+Division ID: 361
+Division Name: 
+==== Debug Log Start ====
+Division ID: 368
+Division Name: 
+==== Debug Log Start ====
+Division ID: 367
+Division Name: 
+==== Debug Log Start ====
+Division ID: 361
+Division Name: 
+==== Debug Log Start ====
+Division ID: 363
+Division Name: 
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+[2024-12-01 15:18:03] Division ID Received: 393
+[2024-12-01 15:18:03] Stage query executed successfully for Division ID 393.
+[2024-12-01 15:18:03] Completed Stages: []
+[2024-12-01 15:18:03] Processing Default Stages for Division ID 393.
+[2024-12-01 15:18:03] Response Data: [{"name":"Stage 1","percentage":20,"is_completed":false},{"name":"Stage 2","percentage":20,"is_completed":false},{"name":"Stage 3","percentage":20,"is_completed":false},{"name":"Stage 4","percentage":20,"is_completed":false},{"name":"Stage 5","percentage":20,"is_completed":false}]
+[2024-12-01 15:18:04] Division ID Received: 394
+[2024-12-01 15:18:04] Stage query executed successfully for Division ID 394.
+[2024-12-01 15:18:04] Completed Stages: {"Stage 1":true}
+[2024-12-01 15:18:04] Processing Default Stages for Division ID 394.
+[2024-12-01 15:18:04] Response Data: [{"name":"Stage 1","percentage":20,"is_completed":true},{"name":"Stage 2","percentage":20,"is_completed":false},{"name":"Stage 3","percentage":20,"is_completed":false},{"name":"Stage 4","percentage":20,"is_completed":false},{"name":"Stage 5","percentage":20,"is_completed":false}]
+[2024-12-01 15:18:05] Division ID Received: 395
+[2024-12-01 15:18:05] Stage query executed successfully for Division ID 395.
+[2024-12-01 15:18:05] Completed Stages: {"Stage 1":true,"Stage 2":true}
+[2024-12-01 15:18:05] Processing Default Stages for Division ID 395.
+[2024-12-01 15:18:05] Response Data: [{"name":"Stage 1","percentage":20,"is_completed":true},{"name":"Stage 2","percentage":20,"is_completed":true},{"name":"Stage 3","percentage":20,"is_completed":false},{"name":"Stage 4","percentage":20,"is_completed":false},{"name":"Stage 5","percentage":20,"is_completed":false}]
+[2024-12-01 15:18:06] Division ID Received: 393
+[2024-12-01 15:18:06] Stage query executed successfully for Division ID 393.
+[2024-12-01 15:18:06] Completed Stages: []
+[2024-12-01 15:18:06] Processing Default Stages for Division ID 393.
+[2024-12-01 15:18:06] Response Data: [{"name":"Stage 1","percentage":20,"is_completed":false},{"name":"Stage 2","percentage":20,"is_completed":false},{"name":"Stage 3","percentage":20,"is_completed":false},{"name":"Stage 4","percentage":20,"is_completed":false},{"name":"Stage 5","percentage":20,"is_completed":false}]
+[2024-12-01 15:18:27] Division ID Received: 393
+[2024-12-01 15:18:27] Stage query executed successfully for Division ID 393.
+[2024-12-01 15:18:27] Completed Stages: []
+[2024-12-01 15:18:27] Processing Default Stages for Division ID 393.
+[2024-12-01 15:18:27] Response Data: [{"name":"Stage 1","percentage":20,"is_completed":false},{"name":"Stage 2","percentage":20,"is_completed":false},{"name":"Stage 3","percentage":20,"is_completed":false},{"name":"Stage 4","percentage":20,"is_completed":false},{"name":"Stage 5","percentage":20,"is_completed":false}]
+[2024-12-01 15:23:55] Division ID Received: 1
+[2024-12-01 15:23:55] Stage query executed successfully for Division ID 1.
+[2024-12-01 15:23:55] Completed Stages: []
+[2024-12-01 15:23:55] Processing Development Division stages.
+[2024-12-01 15:23:55] Response Data: [{"name":"Scoping, Planning and Research","percentage":10,"is_completed":false},{"name":"System Analysis and Design","percentage":10,"is_completed":false},{"name":"Development Stage 1","percentage":10,"is_completed":false},{"name":"Development Stage 2","percentage":10,"is_completed":false},{"name":"Development Stage 3","percentage":10,"is_completed":false},{"name":"Internal Implementation","percentage":10,"is_completed":false},{"name":"QA \/ Unit Testing","percentage":10,"is_completed":false},{"name":"Presentation","percentage":10,"is_completed":false},{"name":"UAT and Modification","percentage":10,"is_completed":false},{"name":"Training and Transition","percentage":3,"is_completed":false},{"name":"Deployment and Bug Fixes","percentage":7,"is_completed":false},{"name":"Operations and Maintenance","percentage":10,"is_completed":false}]
+[2024-12-01 15:23:57] Division ID Received: 2
+[2024-12-01 15:23:57] Stage query executed successfully for Division ID 2.
+[2024-12-01 15:23:57] Completed Stages: []
+[2024-12-01 15:23:57] Processing Default Stages for Division ID 2.
+[2024-12-01 15:23:57] Response Data: [{"name":"Stage 1","percentage":20,"is_completed":false},{"name":"Stage 2","percentage":20,"is_completed":false},{"name":"Stage 3","percentage":20,"is_completed":false},{"name":"Stage 4","percentage":20,"is_completed":false},{"name":"Stage 5","percentage":20,"is_completed":false}]
+[2024-12-01 15:23:58] Division ID Received: 1
+[2024-12-01 15:23:58] Stage query executed successfully for Division ID 1.
+[2024-12-01 15:23:58] Completed Stages: []
+[2024-12-01 15:23:58] Processing Development Division stages.
+[2024-12-01 15:23:58] Response Data: [{"name":"Scoping, Planning and Research","percentage":10,"is_completed":false},{"name":"System Analysis and Design","percentage":10,"is_completed":false},{"name":"Development Stage 1","percentage":10,"is_completed":false},{"name":"Development Stage 2","percentage":10,"is_completed":false},{"name":"Development Stage 3","percentage":10,"is_completed":false},{"name":"Internal Implementation","percentage":10,"is_completed":false},{"name":"QA \/ Unit Testing","percentage":10,"is_completed":false},{"name":"Presentation","percentage":10,"is_completed":false},{"name":"UAT and Modification","percentage":10,"is_completed":false},{"name":"Training and Transition","percentage":3,"is_completed":false},{"name":"Deployment and Bug Fixes","percentage":7,"is_completed":false},{"name":"Operations and Maintenance","percentage":10,"is_completed":false}]
+[2024-12-01 15:23:59] Division ID Received: 2
+[2024-12-01 15:23:59] Stage query executed successfully for Division ID 2.
+[2024-12-01 15:23:59] Completed Stages: []
+[2024-12-01 15:23:59] Processing Default Stages for Division ID 2.
+[2024-12-01 15:23:59] Response Data: [{"name":"Stage 1","percentage":20,"is_completed":false},{"name":"Stage 2","percentage":20,"is_completed":false},{"name":"Stage 3","percentage":20,"is_completed":false},{"name":"Stage 4","percentage":20,"is_completed":false},{"name":"Stage 5","percentage":20,"is_completed":false}]
+[2024-12-01 15:24:01] Division ID Received: 3
+[2024-12-01 15:24:01] Stage query executed successfully for Division ID 3.
+[2024-12-01 15:24:01] Completed Stages: []
+[2024-12-01 15:24:01] Processing Default Stages for Division ID 3.
+[2024-12-01 15:24:01] Response Data: [{"name":"Stage 1","percentage":20,"is_completed":false},{"name":"Stage 2","percentage":20,"is_completed":false},{"name":"Stage 3","percentage":20,"is_completed":false},{"name":"Stage 4","percentage":20,"is_completed":false},{"name":"Stage 5","percentage":20,"is_completed":false}]
+[2024-12-01 15:24:02] Division ID Received: 2
+[2024-12-01 15:24:02] Stage query executed successfully for Division ID 2.
+[2024-12-01 15:24:02] Completed Stages: []
+[2024-12-01 15:24:02] Processing Default Stages for Division ID 2.
+[2024-12-01 15:24:02] Response Data: [{"name":"Stage 1","percentage":20,"is_completed":false},{"name":"Stage 2","percentage":20,"is_completed":false},{"name":"Stage 3","percentage":20,"is_completed":false},{"name":"Stage 4","percentage":20,"is_completed":false},{"name":"Stage 5","percentage":20,"is_completed":false}]
+[2024-12-01 15:24:03] Division ID Received: 1
+[2024-12-01 15:24:03] Stage query executed successfully for Division ID 1.
+[2024-12-01 15:24:03] Completed Stages: []
+[2024-12-01 15:24:03] Processing Development Division stages.
+[2024-12-01 15:24:03] Response Data: [{"name":"Scoping, Planning and Research","percentage":10,"is_completed":false},{"name":"System Analysis and Design","percentage":10,"is_completed":false},{"name":"Development Stage 1","percentage":10,"is_completed":false},{"name":"Development Stage 2","percentage":10,"is_completed":false},{"name":"Development Stage 3","percentage":10,"is_completed":false},{"name":"Internal Implementation","percentage":10,"is_completed":false},{"name":"QA \/ Unit Testing","percentage":10,"is_completed":false},{"name":"Presentation","percentage":10,"is_completed":false},{"name":"UAT and Modification","percentage":10,"is_completed":false},{"name":"Training and Transition","percentage":3,"is_completed":false},{"name":"Deployment and Bug Fixes","percentage":7,"is_completed":false},{"name":"Operations and Maintenance","percentage":10,"is_completed":false}]
+[2024-12-01 15:24:08] Division ID Received: 1
+[2024-12-01 15:24:08] Stage query executed successfully for Division ID 1.
+[2024-12-01 15:24:08] Completed Stages: {"Scoping, Planning and Research":true}
+[2024-12-01 15:24:08] Processing Development Division stages.
+[2024-12-01 15:24:08] Response Data: [{"name":"Scoping, Planning and Research","percentage":10,"is_completed":true},{"name":"System Analysis and Design","percentage":10,"is_completed":false},{"name":"Development Stage 1","percentage":10,"is_completed":false},{"name":"Development Stage 2","percentage":10,"is_completed":false},{"name":"Development Stage 3","percentage":10,"is_completed":false},{"name":"Internal Implementation","percentage":10,"is_completed":false},{"name":"QA \/ Unit Testing","percentage":10,"is_completed":false},{"name":"Presentation","percentage":10,"is_completed":false},{"name":"UAT and Modification","percentage":10,"is_completed":false},{"name":"Training and Transition","percentage":3,"is_completed":false},{"name":"Deployment and Bug Fixes","percentage":7,"is_completed":false},{"name":"Operations and Maintenance","percentage":10,"is_completed":false}]
+[2024-12-01 15:26:09] Division ID Received: 1
+[2024-12-01 15:26:09] Stage query executed successfully for Division ID 1.
+[2024-12-01 15:26:09] Completed Stages: {"Scoping, Planning and Research":true}
+[2024-12-01 15:26:09] Processing Development Division stages.
+[2024-12-01 15:26:09] Response Data: [{"name":"Scoping, Planning and Research","percentage":10,"is_completed":true},{"name":"System Analysis and Design","percentage":10,"is_completed":false},{"name":"Development Stage 1","percentage":10,"is_completed":false},{"name":"Development Stage 2","percentage":10,"is_completed":false},{"name":"Development Stage 3","percentage":10,"is_completed":false},{"name":"Internal Implementation","percentage":10,"is_completed":false},{"name":"QA \/ Unit Testing","percentage":10,"is_completed":false},{"name":"Presentation","percentage":10,"is_completed":false},{"name":"UAT and Modification","percentage":10,"is_completed":false},{"name":"Training and Transition","percentage":3,"is_completed":false},{"name":"Deployment and Bug Fixes","percentage":7,"is_completed":false},{"name":"Operations and Maintenance","percentage":10,"is_completed":false}]
+[2024-12-01 15:26:10] Division ID Received: 2
+[2024-12-01 15:26:10] Stage query executed successfully for Division ID 2.
+[2024-12-01 15:26:10] Completed Stages: []
+[2024-12-01 15:26:10] Processing Default Stages for Division ID 2.
+[2024-12-01 15:26:10] Response Data: [{"name":"Stage 1","percentage":20,"is_completed":false},{"name":"Stage 2","percentage":20,"is_completed":false},{"name":"Stage 3","percentage":20,"is_completed":false},{"name":"Stage 4","percentage":20,"is_completed":false},{"name":"Stage 5","percentage":20,"is_completed":false}]
+[2024-12-01 15:26:32] Division ID Received: 1
+[2024-12-01 15:26:32] Stage query executed successfully for Division ID 1.
+[2024-12-01 15:26:32] Completed Stages: {"Scoping, Planning and Research":true}
+[2024-12-01 15:26:32] Processing Development Division stages.
+[2024-12-01 15:26:32] Response Data: [{"name":"Scoping, Planning and Research","percentage":10,"is_completed":true},{"name":"System Analysis and Design","percentage":10,"is_completed":false},{"name":"Development Stage 1","percentage":10,"is_completed":false},{"name":"Development Stage 2","percentage":10,"is_completed":false},{"name":"Development Stage 3","percentage":10,"is_completed":false},{"name":"Internal Implementation","percentage":10,"is_completed":false},{"name":"QA \/ Unit Testing","percentage":10,"is_completed":false},{"name":"Presentation","percentage":10,"is_completed":false},{"name":"UAT and Modification","percentage":10,"is_completed":false},{"name":"Training and Transition","percentage":3,"is_completed":false},{"name":"Deployment and Bug Fixes","percentage":7,"is_completed":false},{"name":"Operations and Maintenance","percentage":10,"is_completed":false}]
+[2024-12-01 15:27:07] Division ID Received: 1
+[2024-12-01 15:27:07] Stage query executed successfully for Division ID 1.
+[2024-12-01 15:27:07] Completed Stages: {"Scoping, Planning and Research":true}
+[2024-12-01 15:27:07] Processing Development Division stages.
+[2024-12-01 15:27:07] Response Data: [{"name":"Scoping, Planning and Research","percentage":10,"is_completed":true},{"name":"System Analysis and Design","percentage":10,"is_completed":false},{"name":"Development Stage 1","percentage":10,"is_completed":false},{"name":"Development Stage 2","percentage":10,"is_completed":false},{"name":"Development Stage 3","percentage":10,"is_completed":false},{"name":"Internal Implementation","percentage":10,"is_completed":false},{"name":"QA \/ Unit Testing","percentage":10,"is_completed":false},{"name":"Presentation","percentage":10,"is_completed":false},{"name":"UAT and Modification","percentage":10,"is_completed":false},{"name":"Training and Transition","percentage":3,"is_completed":false},{"name":"Deployment and Bug Fixes","percentage":7,"is_completed":false},{"name":"Operations and Maintenance","percentage":10,"is_completed":false}]
+[2024-12-01 15:27:13] Division ID Received: 1
+[2024-12-01 15:27:13] Stage query executed successfully for Division ID 1.
+[2024-12-01 15:27:13] Completed Stages: {"Scoping, Planning and Research":true}
+[2024-12-01 15:27:13] Processing Development Division stages.
+[2024-12-01 15:27:13] Response Data: [{"name":"Scoping, Planning and Research","percentage":10,"is_completed":true},{"name":"System Analysis and Design","percentage":10,"is_completed":false},{"name":"Development Stage 1","percentage":10,"is_completed":false},{"name":"Development Stage 2","percentage":10,"is_completed":false},{"name":"Development Stage 3","percentage":10,"is_completed":false},{"name":"Internal Implementation","percentage":10,"is_completed":false},{"name":"QA \/ Unit Testing","percentage":10,"is_completed":false},{"name":"Presentation","percentage":10,"is_completed":false},{"name":"UAT and Modification","percentage":10,"is_completed":false},{"name":"Training and Transition","percentage":3,"is_completed":false},{"name":"Deployment and Bug Fixes","percentage":7,"is_completed":false},{"name":"Operations and Maintenance","percentage":10,"is_completed":false}]
+[2024-12-01 15:27:20] Division ID Received: 1
+[2024-12-01 15:27:20] Stage query executed successfully for Division ID 1.
+[2024-12-01 15:27:20] Completed Stages: {"Scoping, Planning and Research":true}
+[2024-12-01 15:27:20] Processing Development Division stages.
+[2024-12-01 15:27:20] Response Data: [{"name":"Scoping, Planning and Research","percentage":10,"is_completed":true},{"name":"System Analysis and Design","percentage":10,"is_completed":false},{"name":"Development Stage 1","percentage":10,"is_completed":false},{"name":"Development Stage 2","percentage":10,"is_completed":false},{"name":"Development Stage 3","percentage":10,"is_completed":false},{"name":"Internal Implementation","percentage":10,"is_completed":false},{"name":"QA \/ Unit Testing","percentage":10,"is_completed":false},{"name":"Presentation","percentage":10,"is_completed":false},{"name":"UAT and Modification","percentage":10,"is_completed":false},{"name":"Training and Transition","percentage":3,"is_completed":false},{"name":"Deployment and Bug Fixes","percentage":7,"is_completed":false},{"name":"Operations and Maintenance","percentage":10,"is_completed":false}]
+[2024-12-01 15:27:23] Division ID Received: 1
+[2024-12-01 15:27:23] Stage query executed successfully for Division ID 1.
+[2024-12-01 15:27:23] Completed Stages: {"Scoping, Planning and Research":true,"System Analysis and Design":true}
+[2024-12-01 15:27:23] Processing Development Division stages.
+[2024-12-01 15:27:23] Response Data: [{"name":"Scoping, Planning and Research","percentage":10,"is_completed":true},{"name":"System Analysis and Design","percentage":10,"is_completed":true},{"name":"Development Stage 1","percentage":10,"is_completed":false},{"name":"Development Stage 2","percentage":10,"is_completed":false},{"name":"Development Stage 3","percentage":10,"is_completed":false},{"name":"Internal Implementation","percentage":10,"is_completed":false},{"name":"QA \/ Unit Testing","percentage":10,"is_completed":false},{"name":"Presentation","percentage":10,"is_completed":false},{"name":"UAT and Modification","percentage":10,"is_completed":false},{"name":"Training and Transition","percentage":3,"is_completed":false},{"name":"Deployment and Bug Fixes","percentage":7,"is_completed":false},{"name":"Operations and Maintenance","percentage":10,"is_completed":false}]
+[2024-12-01 15:27:31] Division ID Received: 2
+[2024-12-01 15:27:31] Stage query executed successfully for Division ID 2.
+[2024-12-01 15:27:31] Completed Stages: []
+[2024-12-01 15:27:31] Processing Default Stages for Division ID 2.
+[2024-12-01 15:27:31] Response Data: [{"name":"Stage 1","percentage":20,"is_completed":false},{"name":"Stage 2","percentage":20,"is_completed":false},{"name":"Stage 3","percentage":20,"is_completed":false},{"name":"Stage 4","percentage":20,"is_completed":false},{"name":"Stage 5","percentage":20,"is_completed":false}]
+[2024-12-01 15:27:36] Division ID Received: 2
+[2024-12-01 15:27:36] Stage query executed successfully for Division ID 2.
+[2024-12-01 15:27:36] Completed Stages: {"Stage 1":true}
+[2024-12-01 15:27:36] Processing Default Stages for Division ID 2.
+[2024-12-01 15:27:36] Response Data: [{"name":"Stage 1","percentage":20,"is_completed":true},{"name":"Stage 2","percentage":20,"is_completed":false},{"name":"Stage 3","percentage":20,"is_completed":false},{"name":"Stage 4","percentage":20,"is_completed":false},{"name":"Stage 5","percentage":20,"is_completed":false}]
+[2024-12-01 15:27:46] Division ID Received: 1
+[2024-12-01 15:27:46] Stage query executed successfully for Division ID 1.
+[2024-12-01 15:27:46] Completed Stages: {"Scoping, Planning and Research":true,"System Analysis and Design":true}
+[2024-12-01 15:27:46] Processing Development Division stages.
+[2024-12-01 15:27:46] Response Data: [{"name":"Scoping, Planning and Research","percentage":10,"is_completed":true},{"name":"System Analysis and Design","percentage":10,"is_completed":true},{"name":"Development Stage 1","percentage":10,"is_completed":false},{"name":"Development Stage 2","percentage":10,"is_completed":false},{"name":"Development Stage 3","percentage":10,"is_completed":false},{"name":"Internal Implementation","percentage":10,"is_completed":false},{"name":"QA \/ Unit Testing","percentage":10,"is_completed":false},{"name":"Presentation","percentage":10,"is_completed":false},{"name":"UAT and Modification","percentage":10,"is_completed":false},{"name":"Training and Transition","percentage":3,"is_completed":false},{"name":"Deployment and Bug Fixes","percentage":7,"is_completed":false},{"name":"Operations and Maintenance","percentage":10,"is_completed":false}]
+[2024-12-01 15:27:48] Division ID Received: 2
+[2024-12-01 15:27:48] Stage query executed successfully for Division ID 2.
+[2024-12-01 15:27:48] Completed Stages: {"Stage 1":true,"Stage 2":true,"Stage 3":true,"Stage 4":true,"Stage 5":true}
+[2024-12-01 15:27:48] Processing Default Stages for Division ID 2.
+[2024-12-01 15:27:48] Response Data: [{"name":"Stage 1","percentage":20,"is_completed":true},{"name":"Stage 2","percentage":20,"is_completed":true},{"name":"Stage 3","percentage":20,"is_completed":true},{"name":"Stage 4","percentage":20,"is_completed":true},{"name":"Stage 5","percentage":20,"is_completed":true}]
+[2024-12-01 15:27:50] Division ID Received: 1
+[2024-12-01 15:27:50] Stage query executed successfully for Division ID 1.
+[2024-12-01 15:27:50] Completed Stages: {"Scoping, Planning and Research":true,"System Analysis and Design":true}
+[2024-12-01 15:27:50] Processing Development Division stages.
+[2024-12-01 15:27:50] Response Data: [{"name":"Scoping, Planning and Research","percentage":10,"is_completed":true},{"name":"System Analysis and Design","percentage":10,"is_completed":true},{"name":"Development Stage 1","percentage":10,"is_completed":false},{"name":"Development Stage 2","percentage":10,"is_completed":false},{"name":"Development Stage 3","percentage":10,"is_completed":false},{"name":"Internal Implementation","percentage":10,"is_completed":false},{"name":"QA \/ Unit Testing","percentage":10,"is_completed":false},{"name":"Presentation","percentage":10,"is_completed":false},{"name":"UAT and Modification","percentage":10,"is_completed":false},{"name":"Training and Transition","percentage":3,"is_completed":false},{"name":"Deployment and Bug Fixes","percentage":7,"is_completed":false},{"name":"Operations and Maintenance","percentage":10,"is_completed":false}]
+[2024-12-01 15:28:00] Division ID Received: 2
+[2024-12-01 15:28:00] Stage query executed successfully for Division ID 2.
+[2024-12-01 15:28:00] Completed Stages: {"Stage 1":true,"Stage 2":true,"Stage 3":true,"Stage 4":true,"Stage 5":true}
+[2024-12-01 15:28:00] Processing Default Stages for Division ID 2.
+[2024-12-01 15:28:00] Response Data: [{"name":"Stage 1","percentage":20,"is_completed":true},{"name":"Stage 2","percentage":20,"is_completed":true},{"name":"Stage 3","percentage":20,"is_completed":true},{"name":"Stage 4","percentage":20,"is_completed":true},{"name":"Stage 5","percentage":20,"is_completed":true}]
+[2024-12-01 15:28:09] Division ID Received: 7
+[2024-12-01 15:28:09] Stage query executed successfully for Division ID 7.
+[2024-12-01 15:28:09] Completed Stages: []
+[2024-12-01 15:28:09] Processing Default Stages for Division ID 7.
+[2024-12-01 15:28:09] Response Data: [{"name":"Stage 1","percentage":20,"is_completed":false},{"name":"Stage 2","percentage":20,"is_completed":false},{"name":"Stage 3","percentage":20,"is_completed":false},{"name":"Stage 4","percentage":20,"is_completed":false},{"name":"Stage 5","percentage":20,"is_completed":false}]
+[2024-12-01 15:28:16] Division ID Received: 1
+[2024-12-01 15:28:16] Stage query executed successfully for Division ID 1.
+[2024-12-01 15:28:16] Completed Stages: {"Scoping, Planning and Research":true,"System Analysis and Design":true}
+[2024-12-01 15:28:16] Processing Development Division stages.
+[2024-12-01 15:28:16] Response Data: [{"name":"Scoping, Planning and Research","percentage":10,"is_completed":true},{"name":"System Analysis and Design","percentage":10,"is_completed":true},{"name":"Development Stage 1","percentage":10,"is_completed":false},{"name":"Development Stage 2","percentage":10,"is_completed":false},{"name":"Development Stage 3","percentage":10,"is_completed":false},{"name":"Internal Implementation","percentage":10,"is_completed":false},{"name":"QA \/ Unit Testing","percentage":10,"is_completed":false},{"name":"Presentation","percentage":10,"is_completed":false},{"name":"UAT and Modification","percentage":10,"is_completed":false},{"name":"Training and Transition","percentage":3,"is_completed":false},{"name":"Deployment and Bug Fixes","percentage":7,"is_completed":false},{"name":"Operations and Maintenance","percentage":10,"is_completed":false}]
+[2024-12-01 15:29:34] Division ID Received: 1
+[2024-12-01 15:29:34] Stage query executed successfully for Division ID 1.
+[2024-12-01 15:29:34] Completed Stages: {"Scoping, Planning and Research":true,"System Analysis and Design":true}
+[2024-12-01 15:29:34] Processing Development Division stages.
+[2024-12-01 15:29:34] Response Data: [{"name":"Scoping, Planning and Research","percentage":10,"is_completed":true},{"name":"System Analysis and Design","percentage":10,"is_completed":true},{"name":"Development Stage 1","percentage":10,"is_completed":false},{"name":"Development Stage 2","percentage":10,"is_completed":false},{"name":"Development Stage 3","percentage":10,"is_completed":false},{"name":"Internal Implementation","percentage":10,"is_completed":false},{"name":"QA \/ Unit Testing","percentage":10,"is_completed":false},{"name":"Presentation","percentage":10,"is_completed":false},{"name":"UAT and Modification","percentage":10,"is_completed":false},{"name":"Training and Transition","percentage":3,"is_completed":false},{"name":"Deployment and Bug Fixes","percentage":7,"is_completed":false},{"name":"Operations and Maintenance","percentage":10,"is_completed":false}]
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=2, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=2, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=2, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=3, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=2, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=3, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=2, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=3, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=2, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=3, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=2, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=3, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=2, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=3, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=2, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=25, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=50, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=5, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+2024-12-02 06:03:25 - Inputs: reportType=4, fromDate=2024-12-02, toDate=2024-12-31
+2024-12-02 06:03:25 - Unknown report type: 4.
+2024-12-02 06:03:44 - Inputs: reportType=donna, fromDate=2024-12-02, toDate=2024-12-31
+2024-12-02 06:03:44 - No data found for donna/jovey with date range: 2024-12-02 to 2024-12-31 23:59:59.
+2024-12-02 06:03:54 - Inputs: reportType=donna, fromDate=2024-12-02, toDate=2024-12-31
+2024-12-02 06:03:54 - No data found for donna/jovey with date range: 2024-12-02 to 2024-12-31 23:59:59.
+2024-12-02 06:03:55 - Inputs: reportType=donna, fromDate=2024-12-02, toDate=2024-12-31
+2024-12-02 06:03:55 - No data found for donna/jovey with date range: 2024-12-02 to 2024-12-31 23:59:59.
+2024-12-02 06:03:55 - Inputs: reportType=donna, fromDate=2024-12-02, toDate=2024-12-31
+2024-12-02 06:03:55 - No data found for donna/jovey with date range: 2024-12-02 to 2024-12-31 23:59:59.
+2024-12-02 06:04:11 - Inputs: reportType=jovey, fromDate=2024-12-02, toDate=2024-12-31
+2024-12-02 06:04:11 - No data found for donna/jovey with date range: 2024-12-02 to 2024-12-31 23:59:59.
+2024-12-02 06:04:18 - Inputs: reportType=jovey, fromDate=2024-12-02, toDate=2024-12-31
+2024-12-02 06:04:18 - No data found for donna/jovey with date range: 2024-12-02 to 2024-12-31 23:59:59.
+2024-12-02 06:08:19 - Inputs: reportType=4, fromDate=2024-12-02, toDate=2024-12-31
+2024-12-02 06:08:19 - Unknown report type: 4.
+2024-12-02 06:08:24 - Inputs: reportType=donna, fromDate=2024-12-02, toDate=2024-12-31
+2024-12-02 06:08:24 - Fetching data for Donna/Jovey with eid=4
+2024-12-02 06:08:27 - Inputs: reportType=jovey, fromDate=2024-12-02, toDate=2024-12-31
+2024-12-02 06:08:27 - Fetching data for Donna/Jovey with eid=5
+2024-12-02 06:08:28 - Inputs: reportType=donna, fromDate=2024-12-02, toDate=2024-12-31
+2024-12-02 06:08:28 - Fetching data for Donna/Jovey with eid=4
+2024-12-02 06:08:29 - Inputs: reportType=4, fromDate=2024-12-02, toDate=2024-12-31
+2024-12-02 06:08:29 - Unknown report type: 4.
+2024-12-02 06:08:30 - Inputs: reportType=donna, fromDate=2024-12-02, toDate=2024-12-31
+2024-12-02 06:08:30 - Fetching data for Donna/Jovey with eid=4
+2024-12-02 06:08:31 - Inputs: reportType=jovey, fromDate=2024-12-02, toDate=2024-12-31
+2024-12-02 06:08:31 - Fetching data for Donna/Jovey with eid=5
+2024-12-02 06:09:12 - Inputs: reportType=donna, fromDate=2024-12-02, toDate=2024-12-31
+2024-12-02 06:09:12 - Fetching data for Donna/Jovey with eid=4
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=2, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Project ID: 71
+Current Date: 2025-02-08
+Executing Division Query: SELECT pd.pd_id, pd.division, pp.duration_deadline, IFNULL(prog.progress, 0) as progress, pd.difficulty_rating 
+                  FROM project_division pd
+                  JOIN project_partition pp ON pd.pd_id = pp.pd_id
+                  LEFT JOIN project_progress prog ON pp.pp_id = prog.pp_id
+                  WHERE pp.project_id = 71
+Fetched Division: {"pd_id":"1","division":"Development","duration_deadline":"0000-00-00","progress":"10","difficulty_rating":"60"}
+Fetched Division: {"pd_id":"1","division":"Development","duration_deadline":"0000-00-00","progress":"20","difficulty_rating":"60"}
+Fetched Division: {"pd_id":"2","division":"QA \/ iUAT","duration_deadline":"0000-00-00","progress":"20","difficulty_rating":"20"}
+Fetched Division: {"pd_id":"3","division":"Presentation","duration_deadline":"0000-00-00","progress":"20","difficulty_rating":"1"}
+Fetched Division: {"pd_id":"4","division":"UAT","duration_deadline":"0000-00-00","progress":"0","difficulty_rating":"1"}
+Fetched Division: {"pd_id":"5","division":"POC - Installation \/ Deployment","duration_deadline":"0000-00-00","progress":"0","difficulty_rating":"50"}
+Fetched Division: {"pd_id":"6","division":"POC - Production","duration_deadline":"0000-00-00","progress":"0","difficulty_rating":"50"}
+Fetched Division: {"pd_id":"7","division":"Closed Sales","duration_deadline":"0000-00-00","progress":"0","difficulty_rating":"20"}
+Fetched Division: {"pd_id":"8","division":"PO","duration_deadline":"0000-00-00","progress":"0","difficulty_rating":"10"}
+Number of Divisions: 9
+Division: Development, Days Until Deadline: 739687
+Division: Development, Days Until Deadline: 739687
+Division: QA / iUAT, Days Until Deadline: 739687
+Division: Presentation, Days Until Deadline: 739687
+Division: UAT, Days Until Deadline: 739687
+Division: POC - Installation / Deployment, Days Until Deadline: 739687
+Division: POC - Production, Days Until Deadline: 739687
+Division: Closed Sales, Days Until Deadline: 739687
+Division: PO, Days Until Deadline: 739687
+No divisions are 3 days or less from the deadline
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=2, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
+Parameters: logs_per_page=10, page=1, search=
+fetch_audit_logs.php completed.
